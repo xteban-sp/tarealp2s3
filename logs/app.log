@@ -1,0 +1,290 @@
+2025-08-27T23:41:09.103-05:00  INFO 1508 --- [biblioteca] [main] c.e.tareas3lp2.Tareas3lp2Application     : Starting Tareas3lp2Application using Java 21.0.7 with PID 1508 (D:\Universidad\Archivos\LP2\tareas3lp2\tareas3lp2\target\classes started by Fernando in D:\Universidad\Archivos\LP2\tareas3lp2\tareas3lp2)
+2025-08-27T23:41:09.103-05:00  INFO 1508 --- [biblioteca] [main] c.e.tareas3lp2.Tareas3lp2Application     : No active profile set, falling back to 1 default profile: "default"
+2025-08-27T23:41:10.064-05:00  INFO 1508 --- [biblioteca] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-27T23:41:10.192-05:00  INFO 1508 --- [biblioteca] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 117 ms. Found 2 JPA repository interfaces.
+2025-08-27T23:41:10.828-05:00  INFO 1508 --- [biblioteca] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2025-08-27T23:41:10.847-05:00  INFO 1508 --- [biblioteca] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-27T23:41:10.848-05:00  INFO 1508 --- [biblioteca] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-27T23:41:10.914-05:00  INFO 1508 --- [biblioteca] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-27T23:41:10.915-05:00  INFO 1508 --- [biblioteca] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1762 ms
+2025-08-27T23:41:11.004-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : Class oracle.jdbc.OracleDriver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@76ed5528
+2025-08-27T23:41:11.189-05:00  INFO 1508 --- [biblioteca] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-27T23:41:11.261-05:00  INFO 1508 --- [biblioteca] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-27T23:41:11.307-05:00  INFO 1508 --- [biblioteca] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-27T23:41:11.714-05:00  INFO 1508 --- [biblioteca] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-27T23:41:11.767-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : HikariPool-1 - configuration:
+2025-08-27T23:41:11.772-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : allowPoolSuspension.............false
+2025-08-27T23:41:11.773-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : autoCommit......................true
+2025-08-27T23:41:11.774-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : catalog.........................none
+2025-08-27T23:41:11.775-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : connectionInitSql...............none
+2025-08-27T23:41:11.776-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : connectionTestQuery.............none
+2025-08-27T23:41:11.776-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : connectionTimeout...............30000
+2025-08-27T23:41:11.777-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : credentials.....................com.zaxxer.hikari.util.Credentials@37c2f0b4
+2025-08-27T23:41:11.778-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : dataSource......................none
+2025-08-27T23:41:11.778-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : dataSourceClassName.............none
+2025-08-27T23:41:11.778-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : dataSourceJNDI..................none
+2025-08-27T23:41:11.779-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : dataSourceProperties............{password=<masked>}
+2025-08-27T23:41:11.781-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : driverClassName................."oracle.jdbc.OracleDriver"
+2025-08-27T23:41:11.781-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : exceptionOverride...............none
+2025-08-27T23:41:11.782-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : exceptionOverrideClassName......none
+2025-08-27T23:41:11.782-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : healthCheckProperties...........{}
+2025-08-27T23:41:11.782-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : healthCheckRegistry.............none
+2025-08-27T23:41:11.782-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : idleTimeout.....................600000
+2025-08-27T23:41:11.783-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : initializationFailTimeout.......1
+2025-08-27T23:41:11.783-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : isolateInternalQueries..........false
+2025-08-27T23:41:11.784-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : jdbcUrl.........................jdbc:oracle:thin:@localhost:1521/XEPDB1
+2025-08-27T23:41:11.784-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : keepaliveTime...................120000
+2025-08-27T23:41:11.784-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : leakDetectionThreshold..........0
+2025-08-27T23:41:11.785-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : maxLifetime.....................1800000
+2025-08-27T23:41:11.785-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : maximumPoolSize.................10
+2025-08-27T23:41:11.786-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : metricRegistry..................none
+2025-08-27T23:41:11.786-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : metricsTrackerFactory...........none
+2025-08-27T23:41:11.787-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : minimumIdle.....................10
+2025-08-27T23:41:11.788-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : password........................<masked>
+2025-08-27T23:41:11.790-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : poolName........................"HikariPool-1"
+2025-08-27T23:41:11.791-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : readOnly........................false
+2025-08-27T23:41:11.792-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : registerMbeans..................false
+2025-08-27T23:41:11.792-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : scheduledExecutor...............none
+2025-08-27T23:41:11.793-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : schema..........................none
+2025-08-27T23:41:11.794-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : threadFactory...................internal
+2025-08-27T23:41:11.794-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : transactionIsolation............default
+2025-08-27T23:41:11.794-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : username........................"TAREALP2"
+2025-08-27T23:41:11.795-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariConfig           : validationTimeout...............5000
+2025-08-27T23:41:11.795-05:00  INFO 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-27T23:41:11.803-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (dcdcdc3d-58be-4af0-b1e3-53b495f10285)
+2025-08-27T23:41:12.518-05:00 DEBUG 1508 --- [biblioteca] [main] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (dcdcdc3d-58be-4af0-b1e3-53b495f10285)
+2025-08-27T23:41:12.519-05:00  INFO 1508 --- [biblioteca] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@3dfe59d7
+2025-08-27T23:41:12.521-05:00  INFO 1508 --- [biblioteca] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-27T23:41:12.621-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=1/10, idle=0/10, active=1, waiting=0)
+2025-08-27T23:41:12.622-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (87577781-5470-4a15-88ed-9945c0fc1c31)
+2025-08-27T23:41:12.690-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (87577781-5470-4a15-88ed-9945c0fc1c31)
+2025-08-27T23:41:12.691-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@17714e6b
+2025-08-27T23:41:12.723-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=2/10, idle=1/10, active=1, waiting=0)
+2025-08-27T23:41:12.723-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (0832fab5-7b6f-44c0-b6d7-5d7037575831)
+2025-08-27T23:41:12.831-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (0832fab5-7b6f-44c0-b6d7-5d7037575831)
+2025-08-27T23:41:12.832-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@5c5b2b47
+2025-08-27T23:41:12.863-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=3/10, idle=2/10, active=1, waiting=0)
+2025-08-27T23:41:12.863-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (99af2b34-d11f-4665-a6a6-a4c9ad5ba981)
+2025-08-27T23:41:12.892-05:00  INFO 1508 --- [biblioteca] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 21.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-27T23:41:12.942-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (99af2b34-d11f-4665-a6a6-a4c9ad5ba981)
+2025-08-27T23:41:12.942-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@42d4859
+2025-08-27T23:41:12.973-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=4/10, idle=4/10, active=0, waiting=0)
+2025-08-27T23:41:12.973-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (80f9ba6d-a6f4-4dbe-8cc0-b5335dcfccac)
+2025-08-27T23:41:13.058-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (80f9ba6d-a6f4-4dbe-8cc0-b5335dcfccac)
+2025-08-27T23:41:13.058-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@238dce34
+2025-08-27T23:41:13.089-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=5/10, idle=5/10, active=0, waiting=0)
+2025-08-27T23:41:13.089-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (98a9d138-8134-477c-9eea-a40e589a80b0)
+2025-08-27T23:41:13.184-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (98a9d138-8134-477c-9eea-a40e589a80b0)
+2025-08-27T23:41:13.184-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@2bb8e671
+2025-08-27T23:41:13.221-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=6/10, idle=6/10, active=0, waiting=0)
+2025-08-27T23:41:13.221-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (b5ca2dc9-c033-4d4c-8c00-25cb53eb3ac3)
+2025-08-27T23:41:13.308-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (b5ca2dc9-c033-4d4c-8c00-25cb53eb3ac3)
+2025-08-27T23:41:13.308-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@41f13e78
+2025-08-27T23:41:13.346-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=7/10, idle=7/10, active=0, waiting=0)
+2025-08-27T23:41:13.346-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (0a714076-62a5-46de-8ae4-1898573b9cc4)
+2025-08-27T23:41:13.439-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (0a714076-62a5-46de-8ae4-1898573b9cc4)
+2025-08-27T23:41:13.440-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@516066d3
+2025-08-27T23:41:13.471-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=8/10, idle=8/10, active=0, waiting=0)
+2025-08-27T23:41:13.471-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (9136d9ed-a55d-4fd6-adca-db60bcd35bbc)
+2025-08-27T23:41:13.533-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (9136d9ed-a55d-4fd6-adca-db60bcd35bbc)
+2025-08-27T23:41:13.533-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@5fd2c230
+2025-08-27T23:41:13.579-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=9/10, idle=9/10, active=0, waiting=0)
+2025-08-27T23:41:13.579-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Attempting to create/setup new connection (3fe4f4d2-5fa9-4c79-a66b-cdd82d73c5a8)
+2025-08-27T23:41:13.660-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Established new connection (3fe4f4d2-5fa9-4c79-a66b-cdd82d73c5a8)
+2025-08-27T23:41:13.660-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@2fa9a4b7
+2025-08-27T23:41:13.709-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After adding stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:41:13.709-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-adder] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Connection not added, stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:41:14.182-05:00  INFO 1508 --- [biblioteca] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-27T23:41:16.291-05:00  INFO 1508 --- [biblioteca] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-27T23:41:16.867-05:00  WARN 1508 --- [biblioteca] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-27T23:41:17.015-05:00 DEBUG 1508 --- [biblioteca] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
+2025-08-27T23:41:17.114-05:00 DEBUG 1508 --- [biblioteca] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-27T23:41:17.140-05:00 DEBUG 1508 --- [biblioteca] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-27T23:41:17.188-05:00 DEBUG 1508 --- [biblioteca] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-27T23:41:17.345-05:00  INFO 1508 --- [biblioteca] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/'
+2025-08-27T23:41:17.353-05:00  INFO 1508 --- [biblioteca] [main] c.e.tareas3lp2.Tareas3lp2Application     : Started Tareas3lp2Application in 8.798 seconds (process running for 9.438)
+2025-08-27T23:41:22.195-05:00  INFO 1508 --- [biblioteca] [http-nio-9090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-27T23:41:22.195-05:00  INFO 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-27T23:41:22.195-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-08-27T23:41:22.195-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-08-27T23:41:22.195-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-08-27T23:41:22.196-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@113a89c5
+2025-08-27T23:41:22.197-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@53850535
+2025-08-27T23:41:22.197-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-08-27T23:41:22.198-05:00  INFO 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-08-27T23:41:22.206-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/productos", parameters={}
+2025-08-27T23:41:22.221-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tareas3lp2.controller.general.ProductoController#getAll()
+2025-08-27T23:41:22.352-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.idcategoria,
+        p1_0.estado,
+        p1_0.nombre,
+        p1_0.precio,
+        p1_0.stock 
+    from
+        TAREALP2.tbl_productos p1_0
+2025-08-27T23:41:22.410-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.descripcion,
+        c1_0.estado 
+    from
+        TAREALP2.tbl_categorias c1_0 
+    where
+        c1_0.id=?
+2025-08-27T23:41:22.428-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.descripcion,
+        c1_0.estado 
+    from
+        TAREALP2.tbl_categorias c1_0 
+    where
+        c1_0.id=?
+2025-08-27T23:41:22.431-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.descripcion,
+        c1_0.estado 
+    from
+        TAREALP2.tbl_categorias c1_0 
+    where
+        c1_0.id=?
+2025-08-27T23:41:22.459-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-27T23:41:22.461-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[ProductoDTO(id=1, nombre=Laptop HP, precio=1200, stock=15, estado=A, categoriaId=1, categoriaDescri (truncated)...]
+2025-08-27T23:41:22.535-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-08-27T23:41:33.611-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] o.s.web.servlet.DispatcherServlet        : PUT "/api/v1/productos/5", parameters={}
+2025-08-27T23:41:33.613-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tareas3lp2.controller.general.ProductoController#actualizar(Long, ProductoDTO)
+2025-08-27T23:41:33.731-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] o.s.web.method.HandlerMethod             : Could not resolve parameter [1] in public org.springframework.http.ResponseEntity<com.example.tareas3lp2.dto.ProductoDTO> com.example.tareas3lp2.controller.general.ProductoController.actualizar(java.lang.Long,com.example.tareas3lp2.dto.ProductoDTO): JSON parse error: Unexpected character ('s' (code 115)): was expecting comma to separate Object entries
+2025-08-27T23:41:33.734-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.example.tareas3lp2.controller.error.GlobalExceptionHandler#handleUnreadable(HttpMessageNotReadableException)
+2025-08-27T23:41:33.742-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-27T23:41:33.753-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiResponse(timestamp=2025-08-27T23:41:33.734408200, status=400, message=El cuerpo de la solicitud e (truncated)...]
+2025-08-27T23:41:33.761-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('s' (code 115)): was expecting comma to separate Object entries]
+2025-08-27T23:41:33.767-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-08-27T23:41:42.623-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:41:42.623-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:41:42.996-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] o.s.web.servlet.DispatcherServlet        : PUT "/api/v1/productos/5", parameters={}
+2025-08-27T23:41:42.998-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tareas3lp2.controller.general.ProductoController#actualizar(Long, ProductoDTO)
+2025-08-27T23:41:43.000-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] o.s.web.method.HandlerMethod             : Could not resolve parameter [1] in public org.springframework.http.ResponseEntity<com.example.tareas3lp2.dto.ProductoDTO> com.example.tareas3lp2.controller.general.ProductoController.actualizar(java.lang.Long,com.example.tareas3lp2.dto.ProductoDTO): JSON parse error: Cannot deserialize value of type `java.math.BigDecimal` from String "ss": not a valid representation
+2025-08-27T23:41:43.000-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.example.tareas3lp2.controller.error.GlobalExceptionHandler#handleUnreadable(HttpMessageNotReadableException)
+2025-08-27T23:41:43.004-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-27T23:41:43.004-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiResponse(timestamp=2025-08-27T23:41:43.000517700, status=400, message=El cuerpo de la solicitud e (truncated)...]
+2025-08-27T23:41:43.004-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `java.math.BigDecimal` from String "ss": not a valid representation]
+2025-08-27T23:41:43.004-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-08-27T23:41:51.269-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] o.s.web.servlet.DispatcherServlet        : PUT "/api/v1/productos/5", parameters={}
+2025-08-27T23:41:51.269-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tareas3lp2.controller.general.ProductoController#actualizar(Long, ProductoDTO)
+2025-08-27T23:41:51.283-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [ProductoDTO(id=null, nombre=Batido de Fresa, precio=12.2, stock=15, estado=A, categoriaId=2, categor (truncated)...]
+2025-08-27T23:41:51.359-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.idcategoria,
+        p1_0.estado,
+        p1_0.nombre,
+        p1_0.precio,
+        p1_0.stock 
+    from
+        TAREALP2.tbl_productos p1_0 
+    where
+        p1_0.id=?
+2025-08-27T23:41:51.372-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.descripcion,
+        c1_0.estado 
+    from
+        TAREALP2.tbl_categorias c1_0 
+    where
+        c1_0.id=?
+2025-08-27T23:41:51.434-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] org.hibernate.SQL                        : 
+    update
+        TAREALP2.tbl_productos 
+    set
+        idcategoria=?,
+        estado=?,
+        nombre=?,
+        precio=?,
+        stock=? 
+    where
+        id=?
+2025-08-27T23:41:51.459-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-27T23:41:51.459-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ProductoDTO(id=5, nombre=Batido de Fresa, precio=12.2, stock=15, estado=A, categoriaId=2, categoriaD (truncated)...]
+2025-08-27T23:41:51.459-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-08-27T23:42:06.705-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] o.s.web.servlet.DispatcherServlet        : PUT "/api/v1/productos/5", parameters={}
+2025-08-27T23:42:06.706-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tareas3lp2.controller.general.ProductoController#actualizar(Long, ProductoDTO)
+2025-08-27T23:42:06.708-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [ProductoDTO(id=null, nombre=Batido de Fresa, precio=-1, stock=15, estado=A, categoriaId=2, categoria (truncated)...]
+2025-08-27T23:42:06.760-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.example.tareas3lp2.controller.error.GlobalExceptionHandler#handleValidation(MethodArgumentNotValidException)
+2025-08-27T23:42:06.761-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-08-27T23:42:06.761-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [ApiResponse(timestamp=2025-08-27T23:42:06.761114800, status=400, message=Error de validación, data={ (truncated)...]
+2025-08-27T23:42:06.762-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.example.tareas3lp2.dto.ProductoDTO> com.example.tareas3lp2.controller.general.ProductoController.actualizar(java.lang.Long,com.example.tareas3lp2.dto.ProductoDTO): [Field error in object 'productoDTO' on field 'precio': rejected value [-1]; codes [DecimalMin.productoDTO.precio,DecimalMin.precio,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [productoDTO.precio,precio]; arguments []; default message [precio],true,0.0]; default message [El precio debe ser mayor o igual a 0.]] ]
+2025-08-27T23:42:06.763-05:00 DEBUG 1508 --- [biblioteca] [http-nio-9090-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-08-27T23:42:12.635-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:42:12.635-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:42:42.649-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:42:42.650-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:42:51.360-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@5fd2c230 is alive
+2025-08-27T23:42:51.507-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@5c5b2b47 is alive
+2025-08-27T23:42:54.159-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@2bb8e671 is alive
+2025-08-27T23:42:59.870-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@2fa9a4b7 is alive
+2025-08-27T23:43:01.807-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@17714e6b is alive
+2025-08-27T23:43:02.903-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@42d4859 is alive
+2025-08-27T23:43:08.350-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@3dfe59d7 is alive
+2025-08-27T23:43:10.202-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@238dce34 is alive
+2025-08-27T23:43:10.966-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@516066d3 is alive
+2025-08-27T23:43:11.803-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@41f13e78 is alive
+2025-08-27T23:43:12.665-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:43:12.665-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:43:42.669-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:43:42.669-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:44:12.672-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:44:12.674-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:44:29.193-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@5fd2c230 is alive
+2025-08-27T23:44:30.178-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@5c5b2b47 is alive
+2025-08-27T23:44:35.135-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@2bb8e671 is alive
+2025-08-27T23:44:42.690-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:44:42.690-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:44:46.066-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@2fa9a4b7 is alive
+2025-08-27T23:44:50.911-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@17714e6b is alive
+2025-08-27T23:44:52.862-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@42d4859 is alive
+2025-08-27T23:45:04.186-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@3dfe59d7 is alive
+2025-08-27T23:45:07.345-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@238dce34 is alive
+2025-08-27T23:45:08.495-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@516066d3 is alive
+2025-08-27T23:45:10.295-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@41f13e78 is alive
+2025-08-27T23:45:12.694-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:45:12.694-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:45:42.706-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:45:42.706-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:46:07.025-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@5fd2c230 is alive
+2025-08-27T23:46:08.864-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@5c5b2b47 is alive
+2025-08-27T23:46:12.721-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:46:12.722-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:46:16.116-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@2bb8e671 is alive
+2025-08-27T23:46:32.274-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@2fa9a4b7 is alive
+2025-08-27T23:46:40.012-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@17714e6b is alive
+2025-08-27T23:46:42.729-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:46:42.730-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2025-08-27T23:46:42.824-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - keepalive: connection oracle.jdbc.driver.T4CConnection@42d4859 is alive
+2025-08-27T23:46:55.212-05:00  INFO 1508 --- [biblioteca] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-27T23:46:55.226-05:00  INFO 1508 --- [biblioteca] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-27T23:46:55.231-05:00  INFO 1508 --- [biblioteca] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-27T23:46:55.233-05:00  INFO 1508 --- [biblioteca] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-27T23:46:55.233-05:00 DEBUG 1508 --- [biblioteca] [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Before shutdown stats (total=10/10, idle=10/10, active=0, waiting=0)
+2025-08-27T23:46:55.235-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@3dfe59d7: (connection evicted)
+2025-08-27T23:46:55.239-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@17714e6b: (connection evicted)
+2025-08-27T23:46:55.240-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@5c5b2b47: (connection evicted)
+2025-08-27T23:46:55.241-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@42d4859: (connection evicted)
+2025-08-27T23:46:55.242-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@238dce34: (connection evicted)
+2025-08-27T23:46:55.243-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@2bb8e671: (connection evicted)
+2025-08-27T23:46:55.244-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@41f13e78: (connection evicted)
+2025-08-27T23:46:55.245-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@516066d3: (connection evicted)
+2025-08-27T23:46:55.246-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@5fd2c230: (connection evicted)
+2025-08-27T23:46:55.247-05:00 DEBUG 1508 --- [biblioteca] [HikariPool-1:connection-closer] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Closing connection oracle.jdbc.driver.T4CConnection@2fa9a4b7: (connection evicted)
+2025-08-27T23:46:55.249-05:00 DEBUG 1508 --- [biblioteca] [SpringApplicationShutdownHook] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - After  shutdown stats (total=0/10, idle=0/10, active=0, waiting=0)
+2025-08-27T23:46:55.249-05:00  INFO 1508 --- [biblioteca] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
